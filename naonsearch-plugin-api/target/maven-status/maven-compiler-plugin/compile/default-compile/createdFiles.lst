@@ -1,0 +1,4 @@
+com\naon\plugin\api\CollectedDocument.class
+com\naon\plugin\api\CollectorPlugin.class
+com\naon\plugin\api\PluginExecutionContext.class
+com\naon\plugin\api\PluginKind.class

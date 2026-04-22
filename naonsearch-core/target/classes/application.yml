@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: naonsearch-core
+
+collector:
+  run-on-startup: true
+  source-type: sample-groupware
+  target-index: sample-index

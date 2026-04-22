@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "name": "collector",
+      "type": "com.naon.core.config.CollectorProperties",
+      "sourceType": "com.naon.core.config.CollectorProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "collector.run-on-startup",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.naon.core.config.CollectorProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "collector.source-type",
+      "type": "java.lang.String",
+      "sourceType": "com.naon.core.config.CollectorProperties",
+      "defaultValue": "sample-groupware"
+    },
+    {
+      "name": "collector.target-index",
+      "type": "java.lang.String",
+      "sourceType": "com.naon.core.config.CollectorProperties",
+      "defaultValue": "sample-index"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

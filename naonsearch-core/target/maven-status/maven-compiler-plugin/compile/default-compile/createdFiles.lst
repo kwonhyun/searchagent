@@ -1,0 +1,6 @@
+com\naon\core\config\CollectorProperties.class
+com\naon\core\plugin\PluginRegistry.class
+com\naon\core\CollectorApplication.class
+META-INF\spring-configuration-metadata.json
+com\naon\core\service\CollectionOrchestrator.class
+com\naon\core\bootstrap\StartupCollectionRunner.class
